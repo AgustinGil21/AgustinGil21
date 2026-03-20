@@ -49,10 +49,11 @@ I’m especially interested in:
 
 ### 🕹️ Quiver
 
-A platform inspired by Steam, but focused on managing and interacting with game servers.
+A platform inspired by Steam, but focused on managing and interacting servers.
 
 * Server-centric approach
 * Custom backend in Go
+* Custom frontend in Tauri
 * Focus on performance and scalability
 
 ---
