@@ -33,6 +33,7 @@ I’m especially interested in:
 * PostgreSQL
 * Docker
 * Git
+* Claude Code
 
 **Frontend**
 
